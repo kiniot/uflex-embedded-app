@@ -28,6 +28,12 @@ The firmware currently provides:
 - serial diagnostics, BLE avatar telemetry, and HTTP edge-gateway payloads
 - a PlatformIO/Unity test suite for domain and transport logic
 
+## Hardware Prototype
+
+![uFlex ESP32 wearable sensor prototype](docs/screenshots/hardware-overview.jpg)
+
+The physical prototype combines an ESP32 controller with three distributed inertial sensing points. The firmware reads and fuses those measurements, derives relative joint movement, drives local safety feedback, and publishes therapy telemetry to the rest of the uFlex ecosystem.
+
 ---
 
 ## Overview
